@@ -10,6 +10,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Organize src folder
+        run: |
+          mkdir -p src
+          mv *.ts *.tsx src/ 2>/dev/null || true
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
