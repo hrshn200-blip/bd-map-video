@@ -33,4 +33,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: rendered-video
-          path: out/
+          pa
+          th: out/
