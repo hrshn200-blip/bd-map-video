@@ -12,13 +12,11 @@ jobs:
 
       - name: Organize project files
         run: |
-          mkdir -p src/data public
-          mv data/* src/data/ 2>/dev/null || true
-          mv real.ts src/data/ 2>/dev/null || true
-          mv *.mp3 *.wav *.srt *.png *.jpg *.svg *.json public/ 2>/dev/null || true
-          mv public/package.json public/package-lock.json public/tsconfig.json . 2>/dev/null || true
-          mv *.ts *.tsx src/ 2>/dev/null || true
-          mv src/remotion.config.ts . 2>/dev/null || true
+          mkdir -p src/data public/audio
+          mv real.ts src/data/
+          cp voice.mp3 voice.srt public/
+          mv voice.mp3 voice.srt public/audio/
+          mv Overlay.tsx Root.tsx Scene.tsx Video.tsx camera.ts config.ts design.ts geo.ts icons.tsx index.ts math.ts srt.ts src/
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
