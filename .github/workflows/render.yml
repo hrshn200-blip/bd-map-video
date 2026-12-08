@@ -13,8 +13,8 @@ jobs:
       - name: Organize src folder
         run: |
           mkdir -p src
-          mv *.ts *.tsx src/ 2>/dev/null || true
-
+          mv *.ts *.tsx src/ 2>/dev/null || true 
+          mv data src/ 2>/dev/null || true
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
